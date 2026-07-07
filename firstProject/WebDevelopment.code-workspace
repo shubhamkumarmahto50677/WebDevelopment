@@ -2,10 +2,13 @@
 	"folders": [
 		{
 			"path": ".."
+		},
+		{
+			"path": "../../Programming"
 		}
 	],
 	"settings": {
-		"liveServer.settings.multiRootWorkspaceName": "git2026",
+		"liveServer.settings.multiRootWorkspaceName": "WebDevelopment",
 		"code-runner.runInTerminal": false
 	}
 }
